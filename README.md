@@ -1,6 +1,6 @@
-# WONDERLAB AR — Creative Technology & Digital Production
+# WONDERLAB STUDIO — Creative Technology & Digital Production
 
-A responsive, static GitHub Pages website for WONDERLAB AR. The project uses plain HTML, CSS and vanilla JavaScript; there is no build step or package installation.
+A responsive, static GitHub Pages website for WONDERLAB STUDIO. WonderLab AR is the augmented-reality division, while WonderLab Play is a separate gaming platform. The project uses plain HTML, CSS and vanilla JavaScript; there is no build step or package installation.
 
 ## Site structure
 
@@ -19,7 +19,7 @@ Each route is a folder containing `index.html`, so direct links work on GitHub P
 
 ## Existing WebAR experience retained
 
-The original AR landing page is preserved as `webar-experience.html`, using its original styles in `webar-style.css` and the existing `script.js`. The standalone `ar-camera.html`, its marker assets, QR generator and original contact page remain available. The new AR service page links to the sample gallery. The original WonderLab AR logo file remains unmodified.
+The original AR landing page is preserved as `webar-experience.html`, using its original styles in `webar-style.css` and the existing `script.js`. The standalone `ar-camera.html`, its marker assets, QR generator and original contact page remain available. The new AR service page links to the sample gallery. The original WonderLab Studio logo file remains unmodified.
 
 ## Assets and project references
 
