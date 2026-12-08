@@ -92,7 +92,7 @@
         ['Project Description', data.get('description')]
       ];
       const body = fields.map(([label, value]) => `${label}: ${value}`).join('\n');
-      const subject = `WonderLab AR Project Inquiry — ${data.get('service')}`;
+      const subject = `WonderLab Studio Project Inquiry — ${data.get('service')}`;
       const email = `mailto:wonderlabstudio.lk@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       if (status) {
         status.classList.remove('error');
