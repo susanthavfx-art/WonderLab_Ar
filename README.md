@@ -25,6 +25,7 @@ The original AR landing page is preserved as `webar-experience.html`, using its 
 
 - Existing assets in `assets/` and selected Studio assets in `assets/studio/` are reused. The imported Studio images are optimized WebP copies; original source repositories are not modified.
 - `assets/studio/motion-interactive-concept.webp` is a conceptual visual, not a completed project image.
+- `assets/concepts/` contains optimized visuals derived from the user-supplied website mockups, used as illustrative VR, AR and WonderLab Play artwork. `wonderlab-play-snowboard.webp` is the supplied motion-gaming artwork used in the homepage Play promotion. These images are concept art, not completed client work or evidence of launched project features.
 - Portfolio entries retain the general labels and YouTube links present in the WonderLab Studio source. No client names, awards or testimonials are invented. The portfolio page identifies existing demos, source visuals and the separate Play platform clearly.
 - WonderLab Play remains a separate site and is linked at `https://susanthavfx-art.github.io/WonderLab-Play/`; its code is not included here.
 
